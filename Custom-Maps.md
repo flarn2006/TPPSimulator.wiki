@@ -1,0 +1,28 @@
+If you made a map and want to share it, this is the place to post it!
+
+# How to use
+
+Simply click the "Download" link under the map you want, copy/paste the text into Notepad, and save it with a .tppmap extension. (If you don't have file extensions turned on, you might need to put the file name in quotes when you save it.)
+
+# Useful links
+
+* [Pastebin](http://www.pastebin.com/) - for pasting the contents of the file
+* [Imgur](http://www.imgur.com/) - for uploading map images
+
+# Custom Maps
+
+## Original sample map
+
+**Creator:** flarn2006
+
+![](http://i.imgur.com/ei0Kpmi.png)
+
+[Download](http://pastebin.com/N2jE9pMv)
+
+## Giovanni's Wild Ride
+
+**Creator:** ~~Giovanni~~ Game Freak (designer), flarn2006 (ported to TPP Simulator)
+
+![](http://i.imgur.com/HJSm3lt.png)
+
+[Download](http://pastebin.com/7SuX9i4Y)
