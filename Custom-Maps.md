@@ -11,7 +11,7 @@ Simply click the "Download" link under the map you want, copy/paste the text int
 
 # Custom Maps
 
-## Original sample map
+## Original sample map (included in .zip)
 
 **Creator:** flarn2006
 
@@ -19,7 +19,7 @@ Simply click the "Download" link under the map you want, copy/paste the text int
 
 [Download](http://pastebin.com/N2jE9pMv)
 
-## Giovanni's Wild Ride
+## Giovanni's Wild Ride (included in .zip)
 
 **Creator:** ~~Giovanni~~ Game Freak (designer), flarn2006 (ported to TPP Simulator)
 
