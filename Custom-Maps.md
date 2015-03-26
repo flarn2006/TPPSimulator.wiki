@@ -26,3 +26,11 @@ Simply click the "Download" link under the map you want, copy/paste the text int
 ![](http://i.imgur.com/HJSm3lt.png)
 
 [Download](http://pastebin.com/7SuX9i4Y)
+
+## Viridian Gym HGSS
+
+**Creator:** Game Freak (designer), Pikalax1 (ported to TPP Simulator)
+
+![](http://i.imgur.com/UJOG1ux.png)
+
+[Download](http://pastebin.com/aHKCzwLF)
