@@ -39,6 +39,6 @@ Simply click the "Download" link under the map you want, copy/paste the text int
 
 **Creator:** PikalaxALT
 
-![](http://imgur.com/ua9hcCS)
+![](http://i.imgur.com/ua9hcCS.png)
 
 [Download](http://pastebin.com/BSR9A2BH)
