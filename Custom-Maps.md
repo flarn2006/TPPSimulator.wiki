@@ -34,3 +34,11 @@ Simply click the "Download" link under the map you want, copy/paste the text int
 ![](http://i.imgur.com/UJOG1ux.png)
 
 [Download](http://pastebin.com/aHKCzwLF)
+
+## Mr. Pikalax's Wild Ride
+
+**Creator:** PikalaxALT
+
+![](http://imgur.com/ua9hcCS)
+
+[Download](http://pastebin.com/BSR9A2BH)
