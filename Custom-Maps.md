@@ -50,3 +50,11 @@ Simply click the "Download" link under the map you want, copy/paste the text int
 ![](http://i.imgur.com/PHkB7e2.png)
 
 [Download](http://pastebin.com/m0XiQT6H)
+
+## TPP Plays TPP Simulator
+
+**Creator:** [TwitchSpeaks](http://www.twitch.tv/twitchspeaks) Viewers
+
+![](http://i.imgur.com/WrMqzKi.png)
+
+[Download](http://pastebin.com/4ekTPBUD)
