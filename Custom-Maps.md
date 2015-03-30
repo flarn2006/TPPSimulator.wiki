@@ -42,3 +42,11 @@ Simply click the "Download" link under the map you want, copy/paste the text int
 ![](http://i.imgur.com/ua9hcCS.png)
 
 [Download](http://pastebin.com/BSR9A2BH)
+
+## Mr. David's Wild Ride
+
+**Creator:** davidjl123
+
+![](http://i.imgur.com/PHkB7e2.png)
+
+[Download](http://pastebin.com/m0XiQT6H)
