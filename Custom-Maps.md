@@ -2,11 +2,11 @@ If you made a map and want to share it, this is the place to post it!
 
 # How to use
 
-Simply click the "Download" link under the map you want, copy/paste the text into Notepad, and save it with a .tppmap extension. (If you don't have file extensions turned on, you might need to put the file name in quotes when you save it.)
+Simply right-click the Download link under the map you want and click "Copy Link Location" or whatever the equivalent is in your browser. Then, in TPP Simulator, go to File->Import from Pastebin... and paste the URL.
 
 # Useful links
 
-* [Pastebin](http://www.pastebin.com/) - for pasting the contents of the file
+* [Pastebin](http://www.pastebin.com/) - for pasting the contents of the file (hint: use File->Export Text)
 * [Imgur](http://www.imgur.com/) - for uploading map images
 
 # Custom Maps
