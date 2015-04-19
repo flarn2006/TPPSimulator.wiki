@@ -61,6 +61,22 @@ If the creator did not provide a Paste at Pastebin, then download a `*.tppmap` f
 
 [Paste](http://pastebin.com/aHKCzwLF)
 
+### Kanto Route 10 Ledge
+
+**Creator:** Game Freak (designer), TrainerTimmy (ported to TPP Simulator)
+
+![](http://i.imgur.com/BKE4cpr.png)
+
+[Paste](http://pastebin.com/KTyi0J2z)
+
+### Kanto Route 22 Ledge
+
+**Creator:** Game Freak (designer), TrainerTimmy (ported to TPP Simulator)
+
+![](http://i.imgur.com/2DV2lOv.png)
+
+[Paste](http://pastebin.com/BgRKDdCS)
+
 ### Mr. Pikalax's Wild Ride
 
 **Creator:** PikalaxALT
