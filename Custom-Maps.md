@@ -13,7 +13,7 @@ If you made a map and want to share it, this is the place to post it!
 
 ### Tips
 
-Saving a `*.tppmap` file is an alternative to Pastes.
+Saving a `*.tppmap` file is an alternative to Pastes. In this case, you must have a hosting set up: [GitHub](https://github.com) is a great example of that.
 
 ## To import
 
