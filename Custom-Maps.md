@@ -85,7 +85,7 @@ If the creator did not provide a Paste at Pastebin, then download a `*.tppmap` f
 
 [Paste](http://pastebin.com/4ekTPBUD)
 
-### Kanto Route 10 Ledge
+### Kanto Route 9 Ledge
 
 **Creator:** Game Freak (designer), TrainerTimmy (ported to TPP Simulator)
 
